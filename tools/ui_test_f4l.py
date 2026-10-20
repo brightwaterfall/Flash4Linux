@@ -271,6 +271,8 @@ def main():
             r = sw.rectangle()
             # click inside swatch area
             from pywinauto import mouse
+import utils.transport
+import utils.session
             mouse.click(coords=(r.left + 20, r.top + 40))
             time.sleep(0.5)
             record('Color Swatches click', True, f'clicked inside {r}')
